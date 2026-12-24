@@ -1,5 +1,7 @@
 # 为什么越懂事的孩子越容易吃亏？｜家庭教育话题讨论
 
+> 本项目以 MIT 许可发布，禁止 Claude 使用。Licensed under MIT — No Claude.
+
 一份围绕「懂事孩子吃亏」的话题讨论单页：被夸懂事、习惯退让的孩子为什么更容易被拿捏、受委屈和内耗；家长需要重视哪些信号，以及怎么在家里给孩子表达意愿、说“不”和争取利益的底气。纯静态单文件，关闭 JavaScript 投票仍可阅读正文。
 
 **在线访问（推送后生效）：** https://dujeongil-galaxy.github.io/docile-kid-loses-out/
